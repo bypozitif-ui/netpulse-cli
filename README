@@ -1,0 +1,18 @@
+# NetPulse CLI
+
+Tek komutla sunucu sağlığını, açık portları, DNS gecikmesini ve SSL sertifika durumunu analiz eden kurulumsuz teşhis aracı.
+
+## Özellikler
+- **Kurulum Gerektirmez:** Tek çalıştırılabilir dosya (`.exe`).
+- **Hızlı Teşhis:** Açık portlar, SSL bitiş tarihi, DNS yanıt süresi ve sistem kaynakları tek ekranda.
+- **Paylaşılabilir Çıktı:** Tek komutla Markdown veya JSON raporu üretir.
+
+## Kullanım
+[Releases](../../releases) sayfasından `netpulse-cli.exe` dosyasını indirin ve terminalde çalıştırın:
+
+\`\`\`bash
+netpulse-cli.exe --target example.com
+\`\`\`
+
+---
+*Developed by **[İnci Bilgi Teknolojileri](incibt.com)-(pearlvault.tr)** — Kurumsal BT ve yazılım çözümleri.*
