@@ -29,8 +29,8 @@ except ImportError:
 # ==========================================================
 # BRANDING CONFIGURATION (Edit these two lines for your brand)
 # ==========================================================
-BRAND_NAME = "YourBrand"
-BRAND_URL = "https://example.com"
+BRAND_NAME = "İnci Bilgi Teknolojileri"
+BRAND_URL = "https://incibt.com"
 VERSION = "1.0.0"
 
 DEFAULT_PORTS = [21, 22, 25, 53, 80, 110, 143, 443, 445, 3306, 3389, 5432, 8080, 8443]
